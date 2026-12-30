@@ -1,0 +1,2 @@
+# ANDROID_ICIN_VIDEO_OYNATICISI
+ANDROİD İÇİN VİDEO OYNATICISI - Uygulama Yapıcı ile yapıldı
